@@ -1,0 +1,5 @@
+{
+  "name": "CIFAR-10 Animal CNN Explorer",
+  "description": "A project implementing a CNN for animal classification on the CIFAR-10 dataset, including a Jupyter Notebook and optimized build settings.",
+  "requestFramePermissions": []
+}
